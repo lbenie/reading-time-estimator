@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       marked:
-        specifier: 18.3.0
-        version: 18.3.0
+        specifier: 18.4.0
+        version: 18.4.0
       sanitize-html:
         specifier: 2.18.0
         version: 2.18.0
@@ -1889,8 +1889,8 @@ packages:
     engines: {node: '>= 18'}
     hasBin: true
 
-  marked@18.3.0:
-    resolution: {integrity: sha512-ed8zmPXlBb3UfGXN5iHMQyMhFpdqLgoV5umUXx/Q1R+FW3q8VpqpyoKUwlENL9appo2UMvNLURDVaT3AMOryGA==}
+  marked@18.4.0:
+    resolution: {integrity: sha512-evbvoaiBPFO2lk2kSkIbrwjPMuX/HjKyefPdZbtwccsJWY91xlLF/SzB5hRsAOwStztmKC09i+IGsUcTYMt//A==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -4243,7 +4243,7 @@ snapshots:
 
   marked@15.0.12: {}
 
-  marked@18.3.0: {}
+  marked@18.4.0: {}
 
   meow@13.2.0: {}
 
