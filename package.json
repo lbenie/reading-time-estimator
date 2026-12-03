@@ -173,5 +173,5 @@
     "marked": "18.3.0",
     "sanitize-html": "2.18.0"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.26.0"
 }
