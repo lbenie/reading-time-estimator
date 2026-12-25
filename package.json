@@ -162,7 +162,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "all-contributors-cli": "7.0.4",
     "conventional-changelog-conventionalcommits": "10.4.3",
-    "rollup": "4.71.1",
+    "rollup": "5.2.1",
     "semantic-release": "26.0.3",
     "typescript": "6.0.3",
     "unplugin-auto-import": "21.1.0",
